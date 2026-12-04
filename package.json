@@ -1,0 +1,24 @@
+{
+  "name": "marginalia",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A notes app — Vue 3 SPA, Express REST API, SQLite.",
+  "type": "module",
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "install:all": "npm install",
+    "dev:api": "npm --prefix server run dev",
+    "dev:web": "npm --prefix web run dev",
+    "build": "npm --prefix web run build",
+    "start": "npm --prefix server start",
+    "test": "npm --prefix server test",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down"
+  }
+}

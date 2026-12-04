@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DB_FILE: /app/data/notes.db
+    volumes:
+      - notes-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  notes-data:
